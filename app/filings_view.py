@@ -21,10 +21,10 @@ def _cached_holdings(accession_number: str, db_path: str) -> list[dict]:
 def _format_value(val_thousands: int | None) -> str:
     if val_thousands is None:
         return "—"
-    billions = val_thousands / 1_000_000
+    billions = val_thousands / 1_000_000_000
     if billions >= 1:
         return f"${billions:.2f}B"
-    millions = val_thousands / 1_000
+    millions = val_thousands / 1_000_000
     return f"${millions:.1f}M"
 
 
@@ -90,7 +90,7 @@ def render_filings_view(conn: sqlite3.Connection, fund: dict, db_path: str) -> N
                     "Rank": rank,
                     "Issuer": h["name_of_issuer"] or "—",
                     "CUSIP": h["cusip"] or "—",
-                    "Value ($M)": round(val / 1000, 2),
+                    "Value ($M)": round(val / 1_000_000, 2),
                     "Shares": h["shares_or_prn_amt"],
                     "Type": type_label,
                     "% Portfolio": round(pct, 2),

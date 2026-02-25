@@ -10,6 +10,27 @@ FUNDS = [
     ("0001350694", "Bridgewater Associates, LP", "Bridgewater"),
     ("0001389507", "Discovery Capital Management, LLC", "Discovery Capital"),
     ("0000923093", "Tudor Investment Corp", "Tudor"),
+    # Value / fundamental investors
+    ("0001067983", "Berkshire Hathaway Inc.", "Berkshire"),
+    ("0001336528", "Pershing Square Capital Management, L.P.", "Pershing Square"),
+    ("0001061768", "Baupost Group LLC/MA", "Baupost"),
+    ("0001079114", "Greenlight Capital Inc.", "Greenlight"),
+    ("0001099281", "Third Avenue Management LLC", "Third Avenue"),
+    ("0000732905", "Tweedy, Browne Co LLC", "Tweedy Browne"),
+    ("0000905567", "Yacktman Asset Management LP", "Yacktman"),
+    ("0001036325", "Davis Selected Advisers", "Davis Selected"),
+    ("0000807985", "Southeastern Asset Management Inc/TN/", "Southeastern"),
+    ("0000936753", "Ariel Investments, LLC", "Ariel"),
+    ("0001056831", "Fairholme Capital Management LLC", "Fairholme"),
+    ("0001377581", "First Pacific Advisors, LP", "FPA"),
+    ("0001015079", "Brandes Investment Partners, LP", "Brandes"),
+    ("0000200217", "Dodge & Cox", "Dodge & Cox"),
+    ("0000813917", "Harris Associates L.P.", "Harris/Oakmark"),
+    ("0001720792", "Ruane, Cunniff & Goldfarb L.P.", "Sequoia"),
+    ("0001164833", "Hotchkis & Wiley Capital Management LLC", "Hotchkis & Wiley"),
+    ("0001027796", "Pzena Investment Management LLC", "Pzena"),
+    ("0000807249", "GAMCO Investors, Inc.", "GAMCO/Gabelli"),
+    ("0001510387", "Gotham Asset Management, LLC", "Gotham"),
 ]
 
 CREATE_FUNDS = """

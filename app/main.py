@@ -15,6 +15,7 @@ load_dotenv()
 
 import streamlit as st
 from db.schema import DB_PATH, init_db, get_connection
+from db.queries import get_all_funds
 from app.sidebar import render_sidebar
 from app.filings_view import render_filings_view
 from app.charts import render_chart
@@ -67,9 +68,10 @@ def main() -> None:
     # Read-only connection for the main panel
     read_conn = get_connection(DB_PATH)
     try:
-        render_filings_view(read_conn, selected_fund, DB_PATH)
+        all_funds = get_all_funds(read_conn)
+        render_chart(read_conn, selected_fund, all_funds, DB_PATH)
         st.markdown("---")
-        render_chart(read_conn, selected_fund, DB_PATH)
+        render_filings_view(read_conn, selected_fund, DB_PATH)
     finally:
         read_conn.close()
 
